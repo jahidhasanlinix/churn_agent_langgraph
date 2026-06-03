@@ -20,6 +20,18 @@ An intelligent orchestration agent built with `LangGraph` that automates the ret
 - **Explain:** Extracts the top SHAP factors to provide context-aware insights for every flagged customer.
 - **Personalize:** Leverages LLMs (OpenAI GPT-4o) to draft warm, professional retention emails that directly address the specific pain points identified by the SHAP analysis.
 
+## 📊 Model & Agent Performance
+
+Below is an overview of the model performance and the agentic workflow visualization.
+
+| AUC Comparison | Confusion Matrix |
+| :--- | :--- |
+| ![AUC Comparison](churn_agent_langgraph/auc.png) | ![Confusion Matrix](churn_agent_langgraph/confusionmatrix.png) |
+
+| SHAP Values | Agentic Workflow Viz |
+| :--- | :--- |
+| ![SHAP Values](churn_agent_langgraph/SHAPval.png) | ![Workflow Viz](churn_agent_langgraph/churn_agent_viz.png) |
+
 ## 🛠 Tech Stack
 - **Languages:** Python
 - **Machine Learning:** Scikit-Learn, SHAP, Joblib
